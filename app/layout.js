@@ -13,7 +13,7 @@ export const metadata = {
     'HorizonAI Technologies builds AI, computer vision, data analytics and software solutions, starting with agriculture.',
 };
 
-export const viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover' };
+export const viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover', themeColor: '#0a1128' };
 
 export default function RootLayout({ children }) {
   return (
